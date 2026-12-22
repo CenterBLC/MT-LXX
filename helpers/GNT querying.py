@@ -59,9 +59,9 @@ loadCss(GNT)
 # '''
 
 query = '''
-book book=III_John
+book book=Matthew
  chapter chapter=1 
-   verse verse=1
+   verse verse=12
     word lemma
 '''
 
@@ -84,7 +84,7 @@ loadCss(GNT)
 results = GNT.search("""
 book book=Matthew
     chapter chapter=1
-        verse verse=2
+        verse verse=12
             word lemma
 """)
 

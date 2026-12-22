@@ -25,7 +25,7 @@ def main(
 
     print("MT-LXX  App ready. Type 'help' for commands, 'quit' to exit.")
 
-    fileA_generator.generate()
+    fileB_generator.generate()
     print("external report: file B generated.")
 
     while True:
@@ -40,8 +40,8 @@ def main(
             continue
         if cmd.startswith("datalevel "):
             q = cmd[len("datalevel "):]
-            settings.data_level = q.capitalize()
-            print(f"DataLevel is set to {q}")
+            settings.data_level = q.upper()
+            print(f"DataLevel is set to {settings.data_level}")
             continue
         if cmd == "gnt":
             value = getattr(gnt_wrapper, "temp_ClassName", None)

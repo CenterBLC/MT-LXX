@@ -27,7 +27,13 @@ class FeatureMerger():
 
             {'feature':'mood', 'indicative':'●', 'infinitive':'∾', 'participle':'▦', 'subjunctive':'△', 'imperative':'⚡', 'optative':'☆', },
             {'feature':'sp', 'subs':'■', 'verb':'→', 'art':'▣', 'conj':'∧', 'pron':'☺', 'prep':'↦', 'adjv':'✦', 'advb':'⋆', 'intj':'‼', 'num':'№'},
-            {'feature':'tense', 'aorist':'◆', 'present':'≈', 'imperfect':'◐', 'future':'⇢', 'perfect':'◎', 'pluperfect':'⨀'},   
+            {'feature':'tense', 'aorist':'◆', 'present':'≈', 'imperfect':'◐', 'future':'⇢', 'perfect':'◎', 'pluperfect':'⨀'},  
+
+            # UNSURE WHETHER THIS COMMENT IS CORRECT: these features could be added in this module by being read from GNT, but, since they will be predicted in LXX, they will be added in morphology module instead
+            # for more information concerning the abbreviations of the syntactical structures' coding, see the morphology module
+            # we bring them here only for reference, to ensure their uniqueness among the special symbols, not to use this structure in actuality
+            # since our codes are one-letter words, they fit the overall design of one-letter encoding for AI training
+            # {'feature':'subphrase', '¥':'Y', '¥':'Ỹ', '¥':'Ỵ'},
         ]
 
     def get_word(self, word: str) -> str:

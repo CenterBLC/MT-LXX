@@ -78,6 +78,8 @@ class WordPositionInGntPhrase():
                     continue
                 if (level_index == 3 and not self._manager.settings.fileB_include_lxxPhrases_level3):
                     continue
+                if (level_index == 4 and not self._manager.settings.fileB_include_lxxPhrases_level4):
+                    continue
 
                 subsequentWord_level_descriptor = (
                     self.subsequent_wordHandler.gntPhrasePosition.levelDescriptors[level_index]

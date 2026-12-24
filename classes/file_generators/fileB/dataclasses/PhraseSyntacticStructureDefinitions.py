@@ -30,4 +30,12 @@ class PhraseSyntacticStructureDefinitions:
             in_breaking_structure="Ḋ", # Ḋ (U+1E0A)
             end_of_structure="Ḍ" # Ḍ (U+1E0C)
         ),
+        # Level 4 exists only in Romans 4:17 and II Timothy 1:11 (10 words), inside long phrases that cross a verse boundary.
+        # Without this entry, the generator stops there with an error, even if only level 0 is written.
+        4: LevelLetters(
+            start_of_structure="not_defined",
+            in_subsuming_structure="not_defined", # E (U+0045)
+            in_breaking_structure="Ė", # Ė (U+0116)
+            end_of_structure="Ẹ" # Ẹ (U+1EB8)
+        ),
     }

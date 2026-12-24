@@ -21,6 +21,7 @@ class Settings():
         self._fileB_include_lxxPhrases_level1: bool = False
         self._fileB_include_lxxPhrases_level2: bool = False
         self._fileB_include_lxxPhrases_level3: bool = False
+        self._fileB_include_lxxPhrases_level4: bool = False
 
         # these settings apply to any structure (subphrase, phrase, etc.)
         self._fileB_include_structurePart_start: bool = True
@@ -82,6 +83,10 @@ class Settings():
     @property
     def fileB_include_lxxPhrases_level3(self) -> bool:
         return self._fileB_include_lxxPhrases_level3
+
+    @property
+    def fileB_include_lxxPhrases_level4(self) -> bool:
+        return self._fileB_include_lxxPhrases_level4
 
     @property
     def fileB_display_mode(self) -> FileBDisplayMode:

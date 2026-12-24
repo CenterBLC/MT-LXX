@@ -38,3 +38,15 @@ class GntPhraseHandler():
         if self._the_most_left_word is None:
             self._the_most_left_word = min (self.words)
         return self._the_most_left_word
+
+    def is_crossed_by(self, other: "GntPhraseHandler") -> bool:
+        """
+        True if the other phrase is intercalating: it begins inside this phrase, but ends after it.
+        Neither of the two phrases includes the other.
+
+        Example: Luke 7:17
+            ὁ λόγος οὗτος ... περὶ αὐτοῦ                  (phrase 207729)
+            ἐν ὅλῃ τῇ Ἰουδαίᾳ ... καὶ πάσῃ τῇ περιχώρῳ    (phrase 207730)
+        In the whole NT this happens 5 times: Mark 2:21, Luke 7:17, Acts 2:36, I Corinthians 14:8, Galatians 6:16.
+        """
+        return self.theMostLeftWord < other.theMostLeftWord <= self.theMostRightWord < other.theMostRightWord

@@ -102,6 +102,10 @@ class WordPositionInGntPhrase():
                     else self.getStructureSymbolAccordingToSettings(level_index, SyntacticStructure.START_OF_STRUCTURE) 
                     if self._word_id == level_descriptor.gntPhraseHandler.theMostLeftWord
 
+                    # Must come before the next two, because the words of an intercalating phrase would fall into them.
+                    else self.getStructureSymbolAccordingToSettings(level_index, SyntacticStructure.IN_INTERCALATING_STRUCTURE) 
+                    if self.is_in_intercalating_phrase(level_descriptor)
+
                     else self.getStructureSymbolAccordingToSettings(level_index, SyntacticStructure.IN_SUBSUMING_STRUCTURE) 
                     if level_descriptor.isWordPhysicalPartOfSyntacticStructure
 
@@ -115,6 +119,29 @@ class WordPositionInGntPhrase():
                 
             self._word_position_inPhrase_level_compressedViews = lcvs
         return self._word_position_inPhrase_level_compressedViews
+
+    def is_in_intercalating_phrase(self, level_descriptor: LevelDescriptor) -> bool:
+        """
+        True if the word belongs to an intercalating phrase (see GntPhraseHandler.is_crossed_by).
+
+        Why these words need their own tag: the tags of one level assume that each phrase ends before the next one
+        begins. An intercalating phrase begins in the gap of another phrase and continues after its end.
+        Luke 7:17 without the own tag:
+            ὁ A, λόγος Ã, οὗτος Ã, ἐν Ȧ, ὅλῃ Ȧ, τῇ Ȧ, Ἰουδαίᾳ Ȧ, περὶ Ã, αὐτοῦ Ạ, καὶ Ã, πάσῃ Ã, τῇ Ã, περιχώρῳ Ạ
+        The first phrase is closed at αὐτοῦ, and καὶ stands inside a phrase that was never opened. Besides, nothing shows
+        that ἐν ὅλῃ τῇ Ἰουδαίᾳ belongs to it. With the own tag:
+            ὁ A, λόγος Ã, οὗτος Ã, ἐν Ä, ὅλῃ Ä, τῇ Ä, Ἰουδαίᾳ Ä, περὶ Ã, αὐτοῦ Ạ, καὶ Ä, πάσῃ Ä, τῇ Ä, περιχώρῳ Ạ
+        Now both phrases can be read back from the tags: Ä is the second phrase, and it is closed by the second Ạ.
+        """
+        phrase_handler = level_descriptor.gntPhraseHandler
+
+        if level_descriptor.isWordPhysicalPartOfSyntacticStructure:
+            # After the end of the first phrase: the word's own phrase is the intercalating one.
+            return any(other.is_crossed_by(phrase_handler) for other in self._containing_verseHandler.gntPhraseHandlers)
+
+        # In the gap of the first phrase: the word belongs to another phrase that continues after the first one.
+        return any(phrase_handler.is_crossed_by(other) and self._word_id in other.words
+                   for other in self.containing_PhraseHandlers)
 
     def getStructureSymbolAccordingToSettings(self, level_index: int, structure_part: SyntacticStructure) -> str:
         
@@ -139,6 +166,12 @@ class WordPositionInGntPhrase():
         if structure_part == SyntacticStructure.IN_BREAKING_STRUCTURE:
             if self._manager.settings.fileB_include_structurePart_breaking:
                 return PhraseSyntacticStructureDefinitions.LEVELS[level_index].in_breaking_structure
+            else:
+                return self._manager.settings.orphan_symbol
+            
+        if structure_part == SyntacticStructure.IN_INTERCALATING_STRUCTURE:
+            if self._manager.settings.fileB_include_structurePart_intercalating:
+                return PhraseSyntacticStructureDefinitions.LEVELS[level_index].in_intercalating_structure
             else:
                 return self._manager.settings.orphan_symbol
             

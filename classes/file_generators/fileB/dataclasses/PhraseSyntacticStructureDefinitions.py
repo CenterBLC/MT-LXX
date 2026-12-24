@@ -10,6 +10,7 @@ class PhraseSyntacticStructureDefinitions:
             in_subsuming_structure="Ã", # Ã (U+00C3)
             in_breaking_structure="Ȧ", # Ȧ (U+0226)
             end_of_structure="Ạ", # Ạ (U+1EA0) Z (U+005A)
+            in_intercalating_structure="Ä", # Ä (U+00C4)
         ),
         1: LevelLetters(
             start_of_structure="not_defined",

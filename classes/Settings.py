@@ -27,6 +27,7 @@ class Settings():
         self._fileB_include_structurePart_subsuming: bool = True
         self._fileB_include_structurePart_breaking: bool = True
         self._fileB_include_structurePart_end: bool = True
+        self._fileB_include_structurePart_intercalating: bool = True
 
         # 3-byte alternative: ∅ (U+2205) (3 bytes); 
         # 2-bytes alternatives: Ø (U+00D8); ø (U+00F8); 
@@ -52,6 +53,10 @@ class Settings():
     @property
     def fileB_include_structurePart_end(self) -> bool:
         return self._fileB_include_structurePart_end
+
+    @property
+    def fileB_include_structurePart_intercalating(self) -> bool:
+        return self._fileB_include_structurePart_intercalating
 
 
     @property

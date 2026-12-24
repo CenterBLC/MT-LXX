@@ -178,7 +178,7 @@ Matthew	7	5	Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ 
 Matthew	7	6	Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ
 Matthew	7	7	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Matthew	7	8	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ
-Matthew	7	9	Y Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
+Matthew	7	9	Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Matthew	7	10	Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Matthew	7	11	Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Matthew	7	12	Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ
@@ -272,7 +272,7 @@ Matthew	9	36	Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ
 Matthew	9	37	Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Matthew	9	38	Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ
 Matthew	10	1	Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ
-Matthew	10	2	Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
+Matthew	10	2	Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Matthew	10	3	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Matthew	10	4	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ
 Matthew	10	5	Y Ỹ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ
@@ -775,7 +775,7 @@ Matthew	23	2	Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ
 Matthew	23	3	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ
 Matthew	23	4	Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ
 Matthew	23	5	Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỵ
-Matthew	23	6	Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
+Matthew	23	6	Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Matthew	23	7	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ
 Matthew	23	8	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Matthew	23	9	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ
@@ -1145,7 +1145,7 @@ Mark	3	3	Ỵ Ỵ Y Ỹ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ
 Mark	3	4	Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Mark	3	5	Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ
 Mark	3	6	Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ
-Mark	3	7	Ỵ Y Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỵ
+Mark	3	7	Ỵ Y Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỵ
 Mark	3	8	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ
 Mark	3	9	Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ
 Mark	3	10	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
@@ -1156,7 +1156,7 @@ Mark	3	14	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Ỵ Ỵ
 Mark	3	15	Ỵ Ỵ Ỵ Ỵ Y Ỵ
 Mark	3	16	Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ
 Mark	3	17	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ
-Mark	3	18	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
+Mark	3	18	Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Mark	3	19	Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ
 Mark	3	20	Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Mark	3	21	Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ
@@ -1239,7 +1239,7 @@ Mark	5	21	Ỵ Ỵ Y Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Ỵ Y Ỹ �
 Mark	5	22	Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ
 Mark	5	23	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Mark	5	24	Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ
-Mark	5	25	Y Ỵ Ỵ Y Ỹ Ỵ Y Ỵ
+Mark	5	25	Ỵ Ỵ Ỵ Y Ỹ Ỵ Y Ỵ
 Mark	5	26	Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ
 Mark	5	27	Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỵ
 Mark	5	28	Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ
@@ -1557,7 +1557,7 @@ Mark	12	34	Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ �
 Mark	12	35	Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Y Ỵ Ỵ
 Mark	12	36	Y Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỹ Ỵ
 Mark	12	37	Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ
-Mark	12	38	Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ
+Mark	12	38	Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ
 Mark	12	39	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Mark	12	40	Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ
 Mark	12	41	Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Ỵ Ỵ
@@ -1711,7 +1711,7 @@ Mark	15	36	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ �
 Mark	15	37	Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ
 Mark	15	38	Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỵ
 Mark	15	39	Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Y Ỵ Ỵ
-Mark	15	40	Ỵ Y Ỹ Ỵ Y Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
+Mark	15	40	Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Mark	15	41	Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỵ
 Mark	15	42	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Mark	15	43	Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ Y Ỹ Ỵ Y Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ
@@ -1894,7 +1894,7 @@ Luke	3	19	Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ 
 Luke	3	20	Ỵ Y Ỵ Y Ỵ Ỵ Y Ỵ Y Ỵ
 Luke	3	21	Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ
 Luke	3	22	Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỵ Y Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Y Ỵ Ỵ
-Luke	3	23	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ
+Luke	3	23	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ
 Luke	3	24	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Luke	3	25	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Luke	3	26	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
@@ -2009,7 +2009,7 @@ Luke	6	13	Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Ỵ
 Luke	6	14	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Luke	6	15	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ
 Luke	6	16	Y Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ
-Luke	6	17	Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
+Luke	6	17	Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Luke	6	18	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ
 Luke	6	19	Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ
 Luke	6	20	Ỵ Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ
@@ -2092,7 +2092,7 @@ Luke	7	47	Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ �
 Luke	7	48	Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ
 Luke	7	49	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ
 Luke	7	50	Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỵ
-Luke	8	1	Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỹ Ỵ Y Ỹ Ỹ Ỵ Y Ỹ Ỵ Y Ỵ
+Luke	8	1	Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỹ Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỵ Y Ỵ
 Luke	8	2	Y Ỹ Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Y Ỵ Ỵ
 Luke	8	3	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ
 Luke	8	4	Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Ỵ Y Ỵ
@@ -2654,7 +2654,7 @@ Luke	20	26	Ỵ Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ
 Luke	20	27	Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Luke	20	28	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ
 Luke	20	29	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ
-Luke	20	30	Y Ỹ Ỵ
+Luke	20	30	Ỵ Y Ỵ
 Luke	20	31	Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Luke	20	32	Ỵ Y Ỹ Ỵ Ỵ
 Luke	20	33	Y Ỵ Ỵ Y Ỹ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
@@ -3768,7 +3768,7 @@ John	21	22	Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ
 John	21	23	Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ
 John	21	24	Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ
 John	21	25	Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ
-Acts	1	1	Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỵ
+Acts	1	1	Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỵ
 Acts	1	2	Ỵ Y Ỵ Ỵ Y Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ
 Acts	1	3	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ
 Acts	1	4	Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ
@@ -3788,7 +3788,7 @@ Acts	1	17	Y Ỹ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ
 Acts	1	18	Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ
 Acts	1	19	Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỵ
 Acts	1	20	Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ
-Acts	1	21	Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỵ Y Ỵ Y Ỹ Ỵ
+Acts	1	21	Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỵ Y Ỵ Y Ỹ Ỵ
 Acts	1	22	Ỵ Y Ỹ Ỹ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỵ Y Ỵ Ỵ Y Ỵ
 Acts	1	23	Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ
 Acts	1	24	Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ
@@ -3803,7 +3803,7 @@ Acts	2	6	Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỵ Ỵ Ỵ
 Acts	2	7	Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ
 Acts	2	8	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỵ Ỵ
 Acts	2	9	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
-Acts	2	10	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ
+Acts	2	10	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Y Ỵ Ỵ Ỵ
 Acts	2	11	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỹ Ỵ
 Acts	2	12	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Acts	2	13	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ
@@ -3958,7 +3958,7 @@ Acts	6	9	Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ
 Acts	6	10	Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ
 Acts	6	11	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỵ
 Acts	6	12	Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ
-Acts	6	13	Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
+Acts	6	13	Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Acts	6	14	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ
 Acts	6	15	Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỵ
 Acts	7	1	Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ
@@ -4103,7 +4103,7 @@ Acts	9	40	Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ 
 Acts	9	41	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ
 Acts	9	42	Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ
 Acts	9	43	Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỵ
-Acts	10	1	Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ
+Acts	10	1	Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ
 Acts	10	2	Y Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Y Ỵ
 Acts	10	3	Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ
 Acts	10	4	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỵ Y Ỹ Ỵ
@@ -4885,7 +4885,7 @@ Romans	4	20	Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ
 Romans	4	21	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Romans	4	22	Ỵ Ỵ Ỵ Ỵ Y Ỵ
 Romans	4	23	Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ
-Romans	4	24	Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỵ
+Romans	4	24	Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỵ
 Romans	4	25	Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ
 Romans	5	1	Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ
 Romans	5	2	Y Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ
@@ -4993,7 +4993,7 @@ Romans	8	34	Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ 
 Romans	8	35	Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Romans	8	36	Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỵ
 Romans	8	37	Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Ỵ Ỵ
-Romans	8	38	Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỵ
+Romans	8	38	Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỵ
 Romans	8	39	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Romans	9	1	Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỵ
 Romans	9	2	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỵ
@@ -5557,7 +5557,7 @@ I_Corinthians	14	37	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 I_Corinthians	14	38	Y Ỵ Ỵ Ỵ Ỵ
 I_Corinthians	14	39	Y Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ
 I_Corinthians	14	40	Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ
-I_Corinthians	15	1	Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ
+I_Corinthians	15	1	Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ
 I_Corinthians	15	2	Y Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ
 I_Corinthians	15	3	Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỹ Ỵ
 I_Corinthians	15	4	Y Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỹ Ỵ
@@ -5647,7 +5647,7 @@ II_Corinthians	1	5	Y Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỵ
 II_Corinthians	1	6	Y Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỵ Ỵ
 II_Corinthians	1	7	Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ
 II_Corinthians	1	8	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ
-II_Corinthians	1	9	Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỵ
+II_Corinthians	1	9	Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỵ
 II_Corinthians	1	10	Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Ỵ
 II_Corinthians	1	11	Ỵ Y Ỵ Y Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỹ Ỵ Y Ỵ Ỵ Y Ỵ
 II_Corinthians	1	12	Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỵ
@@ -5744,7 +5744,7 @@ II_Corinthians	6	4	Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 II_Corinthians	6	5	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 II_Corinthians	6	6	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 II_Corinthians	6	7	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
-II_Corinthians	6	8	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ
+II_Corinthians	6	8	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ
 II_Corinthians	6	9	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 II_Corinthians	6	10	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 II_Corinthians	6	11	Y Ỹ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ
@@ -5922,7 +5922,7 @@ Galatians	1	24	Ỵ Ỵ Y Ỵ Y Ỵ
 Galatians	2	1	Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Y Ỵ
 Galatians	2	2	Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỵ Y Ỵ Y Ỵ Ỵ Y Ỵ Y Ỵ Y Ỹ Ỵ
 Galatians	2	3	Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ
-Galatians	2	4	Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ
+Galatians	2	4	Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ
 Galatians	2	5	Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỵ
 Galatians	2	6	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ
 Galatians	2	7	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỵ
@@ -6193,7 +6193,7 @@ Ephesians	6	15	Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ
 Ephesians	6	16	Y Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ
 Ephesians	6	17	Y Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỵ
 Ephesians	6	18	Y Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Y Ỹ Ỹ Ỵ
-Ephesians	6	19	Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỵ
+Ephesians	6	19	Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỵ
 Ephesians	6	20	Y Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Ephesians	6	21	Y Ỵ Ỵ Y Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Ephesians	6	22	Ỵ Ỵ Y Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỵ
@@ -6261,7 +6261,7 @@ Philippians	2	29	Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Ỵ Ỵ
 Philippians	2	30	Ỵ Y Ỹ Ỹ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Philippians	3	1	Y Ỵ Y Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Philippians	3	2	Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỵ
-Philippians	3	3	Y Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ
+Philippians	3	3	Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ
 Philippians	3	4	Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ
 Philippians	3	5	Ỵ Ỵ Y Ỹ Ỵ Y Ỵ Y Ỹ Ỵ Y Ỵ Ỵ
 Philippians	3	6	Y Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ
@@ -6341,7 +6341,7 @@ Colossians	2	6	Y Ỵ Ỵ Y Ỹ Ỵ Y Ỵ Y Ỵ Ỵ
 Colossians	2	7	Y Ỹ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỵ
 Colossians	2	8	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Colossians	2	9	Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ
-Colossians	2	10	Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ
+Colossians	2	10	Y Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ
 Colossians	2	11	Y Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Colossians	2	12	Ỵ Ỵ Y Ỹ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỵ
 Colossians	2	13	Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỵ
@@ -6359,7 +6359,7 @@ Colossians	3	1	Y Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ
 Colossians	3	2	Y Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ
 Colossians	3	3	Ỵ Y Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỵ
 Colossians	3	4	Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Y Ỵ
-Colossians	3	5	Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ
+Colossians	3	5	Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ
 Colossians	3	6	Y Ỵ Ỵ Y Ỹ Ỹ Ỵ
 Colossians	3	7	Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ
 Colossians	3	8	Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Y Ỹ Ỹ Ỵ
@@ -6508,7 +6508,7 @@ II_Thessalonians	2	6	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ
 II_Thessalonians	2	7	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ
 II_Thessalonians	2	8	Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ
 II_Thessalonians	2	9	Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
-II_Thessalonians	2	10	Y Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ
+II_Thessalonians	2	10	Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ
 II_Thessalonians	2	11	Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Y Ỵ Y Ỵ Ỵ Ỵ Y Ỵ
 II_Thessalonians	2	12	Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ
 II_Thessalonians	2	13	Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỵ Y Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ
@@ -6542,8 +6542,8 @@ I_Timothy	1	5	Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 I_Timothy	1	6	Ỵ Ỵ Ỵ Ỵ Y Ỵ
 I_Timothy	1	7	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ
 I_Timothy	1	8	Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
-I_Timothy	1	9	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
-I_Timothy	1	10	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ
+I_Timothy	1	9	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
+I_Timothy	1	10	Y Ỹ Ỹ Ỹ Ỵ Y Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ
 I_Timothy	1	11	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ
 I_Timothy	1	12	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ
 I_Timothy	1	13	Y Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ
@@ -6753,7 +6753,7 @@ Titus	2	4	Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ
 Titus	2	5	Y Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ
 Titus	2	6	Y Ỵ Ỵ Ỵ Ỵ
 Titus	2	7	Y Ỵ Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỵ Y Ỵ
-Titus	2	8	Y Ỹ Ỹ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ
+Titus	2	8	Y Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ
 Titus	2	9	Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ
 Titus	2	10	Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỵ
 Titus	2	11	Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỹ Ỵ
@@ -6785,7 +6785,7 @@ Philemon	1	6	Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Philemon	1	7	Ỵ Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỵ Ỵ
 Philemon	1	8	Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Philemon	1	9	Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ
-Philemon	1	10	Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ
+Philemon	1	10	Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ
 Philemon	1	11	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Philemon	1	12	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ
 Philemon	1	13	Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ
@@ -6985,7 +6985,7 @@ Hebrews	10	11	Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ �
 Hebrews	10	12	Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỵ
 Hebrews	10	13	Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Y Ỹ Ỹ Ỵ
 Hebrews	10	14	Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ
-Hebrews	10	15	Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Y Ỹ Ỵ Ỵ
+Hebrews	10	15	Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ
 Hebrews	10	16	Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ
 Hebrews	10	17	Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Y Ỵ Ỵ Ỵ
 Hebrews	10	18	Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ
@@ -7230,7 +7230,7 @@ I_Peter	1	15	Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ
 I_Peter	1	16	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 I_Peter	1	17	Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ
 I_Peter	1	18	Ỵ Y Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ
-I_Peter	1	19	Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ
+I_Peter	1	19	Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ
 I_Peter	1	20	Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỵ
 I_Peter	1	21	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỵ
 I_Peter	1	22	Y Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Y Ỹ Ỵ Y Ỵ Ỵ Ỵ Ỵ
@@ -7534,13 +7534,13 @@ Jude	1	20	Ỵ Y Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỹ Ỵ Ỵ
 Jude	1	21	Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Y Ỹ Ỵ
 Jude	1	22	Ỵ Ỵ Ỵ Ỵ Ỵ
 Jude	1	23	Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Y Ỹ Ỵ Ỵ Ỵ
-Jude	1	24	Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỵ
+Jude	1	24	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Y Ỵ
 Jude	1	25	Y Ỹ Ỹ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ Y Ỹ Ỹ Ỹ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ
 Revelation	1	1	Y Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỹ Ỹ Ỵ
 Revelation	1	2	Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ
 Revelation	1	3	Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ
 Revelation	1	4	Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Y Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỵ
-Revelation	1	5	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỹ Ỹ Ỵ
+Revelation	1	5	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Y Ỹ Ỹ Ỵ
 Revelation	1	6	Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ
 Revelation	1	7	Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỵ Y Ỵ
 Revelation	1	8	Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỵ Ỵ Y Ỵ Ỵ Y Ỵ
@@ -7843,7 +7843,7 @@ Revelation	18	7	Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ 
 Revelation	18	8	Y Ỵ Y Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỵ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ
 Revelation	18	9	Y Ỹ Ỹ Ỵ Y Ỵ Y Ỹ Ỹ Ỹ Ỵ Y Ỵ Y Ỹ Ỵ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỵ
 Revelation	18	10	Y Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ
-Revelation	18	11	Ỵ Y Ỹ Ỹ Ỵ Y Ỹ Ỵ Y Ỵ Y Ỹ Ỹ Ỵ Ỵ Ỵ Ỵ
+Revelation	18	11	Ỵ Y Ỹ Ỹ Ỵ Y Ỹ Ỵ Y Ỵ Ỵ Y Ỹ Ỵ Ỵ Ỵ Ỵ
 Revelation	18	12	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Revelation	18	13	Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ
 Revelation	18	14	Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỵ Ỵ Y Ỹ Ỹ Ỹ Ỹ Ỵ Ỵ Y Ỵ Ỵ Ỵ Y Ỵ Ỵ Ỵ

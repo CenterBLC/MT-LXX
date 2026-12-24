@@ -101,8 +101,22 @@ class GntVerseHandler():
 
     @property
     def gntPhrases(self) -> tuple[int, ...]:
+        """
+        All phrases that have at least one word in this verse, also those that begin in an earlier verse or end in a later one.
+
+        Why they are found through the words: L.d(verse, 'phrase') returns only phrases that lie completely inside the verse.
+        In the NT, 198 phrases cross a verse boundary and were missing. Their words were tagged as if they had no phrase,
+        or with the tags of the smaller phrases inside. Example, Luke 20:30-31, where "ὁ δεύτερος / καὶ ὁ τρίτος" is one phrase:
+            before: καὶ 0, ὁ 0, δεύτερος 0  /  καὶ 0, ὁ 0, τρίτος 0
+            now:    καὶ 0, ὁ A, δεύτερος Ã  /  καὶ Ã, ὁ Ã, τρίτος Ạ
+        So a verse can now end inside a phrase, and the next verse can begin inside it.
+        """
         if self._gnt_phrases is None:
-            self._gnt_phrases = self._gnt_wrapper.L.d(self._verse_id, 'phrase')
+            self._gnt_phrases = tuple(sorted({
+                phrase_id
+                for word_id in self.words
+                for phrase_id in self._gnt_wrapper.L.u(word_id, 'phrase')
+            }))
         return self._gnt_phrases
 
     @property

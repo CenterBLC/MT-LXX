@@ -1131,7 +1131,7 @@ Mark	2	17	0 Ạ A Ạ Ạ Ạ A Ã Ã Ã Ã Ã Ã Ã Ã Ạ 0 Ạ Ạ Ạ 0 Ạ
 Mark	2	18	0 0 A Ã Ã Ã Ã Ạ 0 0 Ạ 0 Ạ Ạ A Ạ A Ã Ã Ã Ã Ã Ã Ạ Ạ A Ȧ Ã Ạ Ạ Ạ
 Mark	2	19	0 Ạ Ạ A Ạ 0 Ạ A Ã Ã Ạ A Ã Ã Ã Ã Ã Ạ Ạ A Ạ Ạ A Ạ A Ạ Ạ Ạ Ạ
 Mark	2	20	Ạ 0 Ạ 0 Ạ A Ạ A Ạ 0 Ạ Ạ A Ã Ã Ạ
-Mark	2	21	Ạ A Ã Ạ Ạ A Ã Ạ 0 0 Ạ Ạ A Ã Ȧ Ȧ Ã Ạ Ã Ạ 0 A Ạ Ạ
+Mark	2	21	Ạ A Ã Ạ Ạ A Ã Ạ 0 0 Ạ Ạ A Ã Ä Ä Ã Ạ Ä Ạ 0 A Ạ Ạ
 Mark	2	22	0 Ạ Ạ A Ạ A Ã Ạ 0 0 Ạ Ạ A Ạ A Ạ 0 A Ạ Ạ 0 A Ạ 0 A Ạ A Ã Ạ
 Mark	2	23	0 Ạ Ạ A Ã Ạ Ạ A Ã Ạ 0 A Ã Ạ Ạ Ạ Ạ Ạ A Ạ
 Mark	2	24	0 A Ạ Ạ Ạ 0 Ạ Ạ A Ạ Ạ Ạ Ạ
@@ -2058,7 +2058,7 @@ Luke	7	13	0 Ạ Ạ A Ạ Ạ A Ạ 0 Ạ Ạ Ạ Ạ
 Luke	7	14	0 Ạ Ạ A Ạ 0 0 Ạ Ạ 0 Ạ 0 Ạ Ạ Ạ
 Luke	7	15	0 Ạ A Ạ 0 Ạ Ạ 0 Ạ Ạ A Ã Ạ
 Luke	7	16	Ạ 0 Ạ Ạ 0 Ạ A Ạ Ạ 0 A Ạ Ạ A Ạ 0 0 Ạ A Ạ A Ã Ạ
-Luke	7	17	0 Ạ A Ã Ã Ȧ Ȧ Ȧ Ȧ Ã Ạ Ã Ã Ã Ạ
+Luke	7	17	0 Ạ A Ã Ã Ä Ä Ä Ä Ã Ạ Ä Ä Ä Ạ
 Luke	7	18	0 Ạ Ạ A Ã Ạ A Ã Ạ 0 Ạ A Ã Ã Ã Ạ A Ạ
 Luke	7	19	Ạ A Ã Ạ Ạ Ạ Ạ 0 Ạ 0 Ạ Ạ
 Luke	7	20	Ạ 0 A Ạ A Ạ Ạ A Ã Ạ Ạ Ạ A Ạ Ạ Ạ Ạ 0 Ạ 0 Ạ Ạ
@@ -3829,7 +3829,7 @@ Acts	2	32	A Ã Ạ Ạ A Ạ Ạ A Ạ Ạ Ạ
 Acts	2	33	A Ã Ȧ Ã Ạ Ạ A Ȧ Ã Ã Ã Ã Ạ Ạ A Ã Ạ Ạ 0 Ạ Ạ 0 0 0 0
 Acts	2	34	Ạ 0 Ạ Ạ A Ã Ạ Ạ 0 Ạ Ạ Ạ A Ã Ạ Ạ A Ã Ạ
 Acts	2	35	0 0 Ạ A Ã Ạ A Ã Ã Ạ
-Acts	2	36	Ạ 0 Ạ A Ã Ạ 0 A Ã Ȧ Ã Ạ Ȧ Ȧ Ȧ Ã Ã Ã Ã Ã Ạ
+Acts	2	36	Ạ 0 Ạ A Ã Ạ 0 A Ã Ä Ã Ạ Ȧ Ȧ Ȧ Ä Ä Ä Ä Ä Ạ
 Acts	2	37	Ạ 0 Ạ A Ạ Ạ 0 A Ã Ã Ã Ã Ã Ạ Ạ Ạ 0 0
 Acts	2	38	Ạ 0 A Ạ Ạ 0 Ạ A Ạ A Ã Ã Ã Ạ A Ã Ã Ã Ạ 0 Ạ A Ã Ã Ã Ạ
 Acts	2	39	Ạ 0 Ạ A Ạ 0 A Ã Ã Ã Ã Ã Ã Ã Ã Ã Ã Ã Ã Ã Ạ
@@ -5524,7 +5524,7 @@ I_Corinthians	14	4	0 Ạ Ạ Ạ Ạ 0 0 Ạ Ạ Ạ
 I_Corinthians	14	5	Ạ 0 A Ạ Ạ Ạ Ạ 0 0 Ạ Ạ 0 0 Ạ 0 0 Ạ Ạ Ạ 0 Ạ Ạ 0 A Ạ Ạ Ạ
 I_Corinthians	14	6	Ạ 0 0 0 Ạ A Ạ Ạ Ạ Ạ Ạ Ạ 0 Ạ Ạ Ạ A Ã Ã Ã Ã Ã Ã Ã Ã Ã Ạ
 I_Corinthians	14	7	0 0 0 Ạ Ạ A Ã Ã Ạ 0 Ạ A Ạ Ạ Ạ Ạ Ạ A Ã Ã Ã Ạ
-I_Corinthians	14	8	A Ȧ Ȧ Ȧ Ạ Ạ Ạ Ạ Ạ A Ạ
+I_Corinthians	14	8	A Ȧ Ȧ Ä Ạ Ạ Ạ Ạ Ạ A Ạ
 I_Corinthians	14	9	0 A Ạ A Ã Ạ 0 Ạ A Ạ Ạ Ạ Ạ 0 Ạ 0 0 A Ạ 0
 I_Corinthians	14	10	A Ȧ Ȧ Ã Ạ Ạ A Ạ 0 Ạ Ạ
 I_Corinthians	14	11	0 0 Ạ Ạ A Ã Ã Ạ Ạ 0 Ạ Ạ 0 0 Ạ A Ạ Ạ
@@ -6041,7 +6041,7 @@ Galatians	6	12	Ạ Ạ Ạ A Ạ Ạ Ạ Ạ Ạ Ạ 0 A Ã Ã Ạ Ạ Ạ
 Galatians	6	13	0 0 A Ã Ạ Ạ Ạ 0 Ạ Ạ Ạ 0 A Ã Ã Ạ Ạ
 Galatians	6	14	Ạ 0 Ạ Ạ Ạ 0 Ạ A Ã Ã Ã Ã Ã Ã Ạ A Ạ Ạ Ạ Ạ Ạ Ạ
 Galatians	6	15	A Ȧ Ã Ȧ Ȧ Ã Ã Ã Ã Ạ
-Galatians	6	16	0 Ạ A Ã Ạ Ạ A Ȧ Ȧ Ã Ạ Ã Ã Ã Ã Ã Ạ
+Galatians	6	16	0 Ạ A Ã Ạ Ạ A Ä Ä Ã Ạ Ä Ä Ä Ä Ä Ạ
 Galatians	6	17	A Ạ Ạ Ạ Ạ Ạ Ạ 0 A Ã Ã Ạ A Ã Ã Ạ Ạ
 Galatians	6	18	A Ã Ã Ã Ã Ã Ạ A Ã Ã Ạ 0 0
 Ephesians	1	1	A Ã Ã Ã Ã Ã Ạ A Ã Ã Ã Ã Ã Ã Ã Ã Ã Ạ

@@ -54,6 +54,10 @@ class WordPositionInLxxSubphrase():
                         # or phrasePos.is_only_in_onePhrase_but_not_otherPhrase # e.g., 3 John 1:9??? don't remember -- but this is a confirmed superflous condition which is probably covered by other conditions
                         or gntPhrPos.is_lastWord_before_phraseRupture # e.g., 3 John 1:4: phrase:254291 (word: 127310) μειζοτέραν (Y) -- ... -- χαράν
                         or gntPhrPos.is_inside_phrase_but_is_lastWord_before_additionalPhraseAppears # e.g., 3 John 1:9 phrase 254330 (word 127376) ὁ (Y) 
+                        # A subphrase always ends with its verse, even if its phrase continues in the next verse,
+                        # e.g., Luke 20:30-31: ὁ δεύτερος / καὶ ὁ τρίτος is one phrase, but two subphrases.
+                        # Why: without this line, the subphrase would be left open at δεύτερος, and καὶ would open a new one.
+                        or self._word_id == self._containing_verseHandler.words[-1]
                 )
             self._is_most_right_word_calculated = True
         return self._is_most_right_word

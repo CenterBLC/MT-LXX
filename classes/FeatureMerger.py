@@ -1,5 +1,6 @@
 # from classes.Manager import Manager
 from .GntApiWrapper import GntApiWrapper
+from .GreekLetters import make_uniform, make_uniform_lemma
 from .enums.FileAMergeMode import FileAMergeMode
 
 from tf.core.nodefeature import NodeFeatures
@@ -100,6 +101,10 @@ class FeatureMerger():
     def get_lemma_value(self, word: str, normalized: str) -> str:
         # this is a fix against lemma error with 'replace'; using Heberew 'lamed' character to tell AI that this is a separate 'lemma' entity value. ":" is a category separator for AI.
         value = self.F.lemma.v(word).replace(' ', '')
+        # The lemma gets the same uniform letters as the word (see GreekLetters.py), and this must happen BEFORE the comparison
+        # in the next line. Why: in the LXX, the word καὶ and its lemma καί differ only in the accent. In the NT they are equal
+        # and the lemma is written as '≡'. If the letters were made uniform only later, the LXX would have 🧭:καί✂:καί, which the model has never seen.
+        value = make_uniform_lemma(value)
         value = '≡' if value == normalized else value
         return f"✂:{value}"
 
@@ -107,7 +112,11 @@ class FeatureMerger():
         
         # region preparing return blocks
         # using Heberew 'nun' character to tell AI that this is a separate 'normalized' entity value. ":" is a category separator for AI.
-        normalized = self.F.normalized.v(word)
+        # make_uniform: every letter is written with a character that the model knows from the NT.
+        # Why: an unknown character stops the prediction. This concerned 237,622 of the 623,693 words of the LXX;
+        # after making the letters uniform 144 were left, and these get the nearest known letter (see GreekLetters.py).
+        # The words of the NT are not changed by this.
+        normalized = make_uniform(self.F.normalized.v(word))
         n = f"🧭:{normalized}" 
         l = self.get_lemma_value(word, normalized)
 
